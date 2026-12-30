@@ -1,0 +1,18 @@
+
+{
+  "name": "OG REAL'S Tournament Arena",
+  "short_name": "OG REAL'S",
+  "start_url": "/Og-reals-/",
+  "scope": "/Og-reals-/",
+  "display": "standalone",
+  "background_color": "#10072b",
+  "theme_color": "#10072b",
+  "icons": [
+    {
+      "src": "/Og-reals-/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
