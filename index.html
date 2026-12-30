@@ -548,4 +548,15 @@ auth.onAuthStateChanged(u=>{
 });
 })();
 </script>
+ 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("OG REAL'S App Ready"))
+      .catch(err => console.error(err));
+  });
+}
+</script>
+ 
 </body></html>
